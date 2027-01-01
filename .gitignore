@@ -1,0 +1,15 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!CITATION.cff
+!code/
+!code/*.py
+!figures/
+!figures/*.png
+!results/
+!results/*.csv
+
+!results/*.txt
+!data/
+!data/places.csv

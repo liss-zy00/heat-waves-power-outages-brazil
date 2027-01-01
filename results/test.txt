@@ -1,0 +1,30 @@
+300 places, 5723528 unplanned outages 2018-2025
+Dry heat wave, 2021-2025: +6.3% [+2.7; +9.6]  n=5703
+  2018: +2.5% [-16.4; +23.4]  n=105
+  2019: +11.1% [-0.4; +18.6]  n=1125
+  2020: +15.0% [+6.6; +21.5]  n=1104
+  2021: +7.4% [-2.4; +16.3]  n=532
+  2022: +2.8% [-16.3; +27.0]  n=65
+  2023: +7.2% [+2.2; +11.4]  n=2050
+  2024: +4.8% [-3.0; +12.1]  n=1842
+  2025: +6.0% [-1.4; +13.6]  n=1214
+Above percentile 90: +3.9% [+1.6; +5.8]  n=15431
+Above percentile 97.5: +13.0% [+9.1; +17.1]  n=1942
+Above percentile 99: +15.9% [+9.6; +23.5]  n=461
+First two hot days: +4.9% [+3.1; +7.1]  n=11508
+Cause: overload: +32.4% [+15.4; +50.3]  n=32627
+Cause: material: +5.8% [+2.7; +8.8]  n=489614
+Cause: weather: +6.1% [-4.7; +16.5]  n=96518
+Cause: fire: +8.0% [-9.2; +28.7]  n=8675
+Cause: trees: +7.7% [-0.2; +15.6]  n=89697
+Cause: animals: -0.0% [-5.4; +5.9]  n=64112
+Cause: no_storm_fire: +6.7% [+3.2; +9.9]  n=954539
+Cause: planned: -0.8% [-11.2; +7.7]  n=70724
+5 degrees more, dry days: -1.5% [-3.7; +0.4]  n=219101
+Wave 7 days later: -2.7% [-5.6; +0.3]  n=5996
+Region: South (38 places): +9.6% [-7.6; +20.2]  n=244
+Region: Southeast, south of 20 S (99 places): +7.5% [+1.3; +12.5]  n=1729
+Region: Southeast and Centre-West, 20 to 12 S (61 places): +11.8% [+6.4; +17.4]  n=1561
+Region: North and Northeast (102 places): +1.4% [-3.0; +5.1]  n=2169
+leaving out one company at a time: +5.0% to +6.9%
+Simple check, same place, month and weekday: +4.0% [-1.4; +10.1]  n=3768

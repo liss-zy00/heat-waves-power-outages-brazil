@@ -1,0 +1,29 @@
+what,n,effect,low,high
+"Dry heat wave, 2021-2025",5703,6.3,2.7,9.6
+2018,105,2.5,-16.4,23.4
+2019,1125,11.1,-0.4,18.6
+2020,1104,15.0,6.6,21.5
+2021,532,7.4,-2.4,16.3
+2022,65,2.8,-16.3,27.0
+2023,2050,7.2,2.2,11.4
+2024,1842,4.8,-3.0,12.1
+2025,1214,6.0,-1.4,13.6
+Above percentile 90,15431,3.9,1.6,5.8
+Above percentile 97.5,1942,13.0,9.1,17.1
+Above percentile 99,461,15.9,9.6,23.5
+First two hot days,11508,4.9,3.1,7.1
+Cause: overload,32627,32.4,15.4,50.3
+Cause: material,489614,5.8,2.7,8.8
+Cause: weather,96518,6.1,-4.7,16.5
+Cause: fire,8675,8.0,-9.2,28.7
+Cause: trees,89697,7.7,-0.2,15.6
+Cause: animals,64112,-0.0,-5.4,5.9
+Cause: no_storm_fire,954539,6.7,3.2,9.9
+Cause: planned,70724,-0.8,-11.2,7.7
+"5 degrees more, dry days",219101,-1.5,-3.7,0.4
+Wave 7 days later,5996,-2.7,-5.6,0.3
+Region: South (38 places),244,9.6,-7.6,20.2
+"Region: Southeast, south of 20 S (99 places)",1729,7.5,1.3,12.5
+"Region: Southeast and Centre-West, 20 to 12 S (61 places)",1561,11.8,6.4,17.4
+Region: North and Northeast (102 places),2169,1.4,-3.0,5.1
+"Simple check, same place, month and weekday",3768,4.0,-1.4,10.1
