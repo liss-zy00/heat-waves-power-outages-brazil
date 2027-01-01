@@ -1,83 +1,85 @@
-# Heat waves and power outages in Brazil
+# Ondas de calor e falta de luz no Brasil
 
-**In dry heat waves, 300 places in Brazil had about 6 % more unplanned power outages than on other dry days of the same month. On the very hottest days it was 16 %. Outages from overload went up by a third. A day that is only a little warmer makes no difference.**
+*[English version](README.en.md)*
 
-![Effect by how hot the wave is, and by cause](figures/heat_waves.png)
+**Em ondas de calor sem chuva, 300 lugares do Brasil tiveram cerca de 6 % mais faltas de luz não programadas do que em outros dias secos do mesmo mês. Nos dias mais quentes de todos, foram 16 % a mais. As faltas por sobrecarga subiram um terço. Um dia só um pouco mais quente não faz diferença.**
 
-*Dots are the best estimate, bars the 95 % range. A wave here is the third hot day in a row or later, with no rain on the day, the day before or the day after.*
+![Efeito pelo calor da onda e pela causa](figures/heat_waves_pt.png)
 
-Hot days often end in a storm, and storms also cut the power. So we look only at dry days. The rule was written before opening the data of 2021 to 2025.
+*Os pontos são a melhor estimativa, e as barras, a margem de 95 %. Onda aqui é do terceiro dia quente seguido em diante, sem chuva no dia, na véspera nem no dia seguinte.*
 
-## Findings
+Dia quente muitas vezes acaba em temporal, e temporal também derruba a luz. Por isso olhamos só dias secos. A regra foi escrita antes de abrir os dados de 2021 a 2025.
 
-**1. Dry heat waves bring more outages:** +6.3 % (2.7 to 9.6), in 5,703 wave days from 2021 to 2025. All five years are on the same side, and so are 2018, 2019 and 2020.
+## O que achamos
 
-**2. The hotter, the more.**
+**1. Onda de calor seca traz mais faltas de luz:** +6,3 % (2,7 a 9,6), em 5.703 dias de onda de 2021 a 2025. Os cinco anos apontam para o mesmo lado, e também 2018, 2019 e 2020.
 
-| Third hot day or later, hotter than | More outages | 95 % range |
+**2. Quanto mais quente, mais.**
+
+| Terceiro dia quente em diante, mais quente que | Faltas a mais | Margem de 95 % |
 |---|---|---|
-| 90 % of the days of that place | +3.9 % | 1.6 to 5.8 |
-| **95 %** (the rule) | **+6.3 %** | 2.7 to 9.6 |
-| 97.5 % | +13.0 % | 9.1 to 17.1 |
-| 99 % | +15.9 % | 9.6 to 23.5 |
+| 90 % dos dias daquele lugar | +3,9 % | 1,6 a 5,8 |
+| **95 %** (a regra) | **+6,3 %** | 2,7 a 9,6 |
+| 97,5 % | +13,0 % | 9,1 a 17,1 |
+| 99 % | +15,9 % | 9,6 a 23,5 |
 
-The first two hot days already count: +4.9 % (3.1 to 7.1).
+Os dois primeiros dias quentes já contam: +4,9 % (3,1 a 7,1).
 
-**3. The cause fits.** The companies write down a cause for each outage.
+**3. A causa combina.** As distribuidoras anotam uma causa para cada falta.
 
-| Cause | In dry heat waves | 95 % range |
+| Causa | Em ondas de calor secas | Margem de 95 % |
 |---|---|---|
-| Overload | **+32 %** | 15 to 50 |
-| Equipment or material, overload included | +6 % | 3 to 9 |
-| Trees | +8 % | 0 to 16 |
-| Animals, which should not change | 0 % | -5 to 6 |
-| Planned works, which should not change | -1 % | -11 to 8 |
-| All but storms and fires | +7 % | 3 to 10 |
+| Sobrecarga | **+32 %** | 15 a 50 |
+| Equipamento ou material, com a sobrecarga junto | +6 % | 3 a 9 |
+| Árvores | +8 % | 0 a 16 |
+| Animais, que não deveria mudar | 0 % | -5 a 6 |
+| Obras programadas, que não deveria mudar | -1 % | -11 a 8 |
+| Todas menos temporais e queimadas | +7 % | 3 a 10 |
 
-Overload is only 3 % of all outages. Most of the extra ones are equipment failures and other causes.
+Sobrecarga é só 3 % de todas as faltas. A maior parte das que aparecem a mais é falha de equipamento e outras causas.
 
-**4. Warm is not hot.** On dry days in general, 5 degrees more do nothing we can see: -1.5 % (-3.7 to 0.4).
+**4. Morno não é quente.** Nos dias secos em geral, 5 graus a mais não fazem nada que dê para ver: -1,5 % (-3,7 a 0,4).
 
-**5. It changes with the region.**
+**5. Muda com a região.**
 
-| Region | In dry heat waves | 95 % range |
+| Região | Em ondas de calor secas | Margem de 95 % |
 |---|---|---|
-| Southeast and Centre-West, 12° to 20° S | +11.8 % | 6.4 to 17.4 |
-| Southeast, south of 20° S | +7.5 % | 1.3 to 12.5 |
-| South | +9.6 % | -7.6 to 20.2 |
-| North and Northeast | +1.4 % | -3.0 to 5.1 |
+| Sudeste e Centro-Oeste, de 12° a 20° S | +11,8 % | 6,4 a 17,4 |
+| Sudeste, ao sul de 20° S | +7,5 % | 1,3 a 12,5 |
+| Sul | +9,6 % | -7,6 a 20,2 |
+| Norte e Nordeste | +1,4 % | -3,0 a 5,1 |
 
-### What did not come out clean
+### O que não saiu limpo
 
-- **A simpler count is weaker.** If we just divide wave days by other dry days of the same place, month and weekday, we get +4.0 %, with a range that includes zero (-1.4 to 10.1).
-- **Our first try missed it.** With 2018 and 2019 only, and without looking at waves, we had concluded that heat alone did not matter.
-- Seven days after a wave there are slightly fewer outages, -2.7 % (-5.6 to 0.3). It should be zero.
+- **Uma conta mais simples dá um resultado mais fraco.** Dividindo os dias de onda pelos outros dias secos do mesmo lugar, mês e dia da semana, dá +4,0 %, com margem que inclui o zero (-1,4 a 10,1).
+- **Nossa primeira tentativa não viu o efeito.** Só com 2018 e 2019, e sem olhar ondas, tínhamos concluído que o calor sozinho não importava.
+- Sete dias depois de uma onda há um pouco menos de faltas, -2,7 % (-5,6 a 0,3). Deveria ser zero.
 
-### Careful with the 2025 file
+### Cuidado com o arquivo de 2025
 
-In the 2025 file of the regulator, **every line is there twice**: 19.4 million lines for 9.7 million outages. We checked that every count by area, day and type is even, and divided by two. If you use this file without doing so, 2025 looks like a year with twice the outages.
+No arquivo de 2025 da agência reguladora, **cada linha está duas vezes**: 19,4 milhões de linhas para 9,7 milhões de faltas. Conferimos que toda contagem por área, dia e tipo é par, e dividimos por dois. Quem usa o arquivo sem fazer isso vê 2025 com o dobro de faltas.
 
-## How it works
+## Como funciona
 
-1. **Places:** 300 areas of the grid, drawn from the areas that have the name of a single municipality and had 300 or more unplanned outages in 2018 and in 2019.
-2. **Outages:** 5.7 million unplanned ones from 2018 to 2025, from the open data of the regulator, ANEEL.
-3. **Weather:** daily maximum, rain and wind at the municipality, from NASA POWER.
-4. **Comparison:** each place with itself in the same month, with rain, wind, weekday and holidays also counted. Dry means less than 1 mm on the day before, the day and the day after.
-5. **Ranges:** whole weeks of the calendar are drawn again, because a heat wave covers many places at once.
+1. **Lugares:** 300 áreas da rede, sorteadas entre as que têm o nome de um só município e tiveram 300 ou mais faltas não programadas em 2018 e em 2019.
+2. **Faltas de luz:** 5,7 milhões de faltas não programadas de 2018 a 2025, dos dados abertos da agência reguladora, a ANEEL.
+3. **Tempo:** máxima do dia, chuva e vento no município, da NASA POWER.
+4. **Comparação:** cada lugar com ele mesmo no mesmo mês, contando também chuva, vento, dia da semana e feriados. Seco é menos de 1 mm na véspera, no dia e no dia seguinte.
+5. **Margens:** semanas inteiras do calendário são sorteadas de novo, porque uma onda de calor atinge muitos lugares ao mesmo tempo.
 
-Leaving out any one company, the result stays between +5.0 % and +6.9 %.
+Tirando qualquer distribuidora, uma por vez, o resultado fica entre +5,0 % e +6,9 %.
 
-## Find what you need
+## Ache o que precisa
 
-| You want | Go to |
+| Você quer | Vá para |
 |---|---|
-| Every number of this page | [`results/effects.csv`](results/effects.csv) |
-| The full output, year by year | [`results/test.txt`](results/test.txt) |
-| The 300 places | [`data/places.csv`](data/places.csv) |
+| Todos os números desta página | [`results/effects.csv`](results/effects.csv) |
+| O resultado completo, ano a ano | [`results/test.txt`](results/test.txt) |
+| Os 300 lugares | [`data/places.csv`](data/places.csv) |
 
-## Reproduce
+## Refazer
 
-Put the yearly `.parquet` files from [ANEEL](https://dadosabertos.aneel.gov.br/dataset/interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao) in `data/`, named `2018.parquet` to `2025.parquet` (about 1.9 GB).
+Ponha os arquivos `.parquet` de cada ano da [ANEEL](https://dadosabertos.aneel.gov.br/dataset/interrupcoes-de-energia-eletrica-nas-redes-de-distribuicao) em `data/`, com os nomes de `2018.parquet` a `2025.parquet` (cerca de 1,9 GB).
 
 ```bash
 pip install numpy pandas pyarrow matplotlib
@@ -87,21 +89,21 @@ python code/s3_test.py
 python code/s4_figure.py
 ```
 
-## What was known before
+## O que já se sabia
 
-- Heat waves and outages have been linked before in the United States, for example in [Texas](https://doi.org/10.3390/su18126205).
-- In Brazil we found reports about demand, storms and fires, but no measure like this one. We searched the web and Crossref on 1 January 2027.
+- Ondas de calor e faltas de luz já foram ligadas antes nos Estados Unidos, por exemplo no [Texas](https://doi.org/10.3390/su18126205).
+- No Brasil, achamos textos sobre consumo, temporais e queimadas, mas nenhuma medida como esta. Procuramos na web e no Crossref em 1 de janeiro de 2027.
 
-## Limits
+## Limites
 
-- Independent work, not peer reviewed.
-- **This does not prove the cause.** Overload and the animals check point to heat and demand, but the satellite can miss a local storm.
-- The split by cause, by region and by how hot were done after seeing the main result. Only the first line of the findings follows the rule written before.
-- Outages are counted, not people or hours without power.
-- The weather comes from a grid of about 50 km. It misses hot spots inside cities.
-- Places with a municipality's name are not a sample of the big cities, where one municipality has many areas.
-- 2026 is out, because the format of the data changed.
+- Trabalho independente, sem revisão por pares.
+- **Isto não prova a causa.** A sobrecarga e o controle dos animais apontam para calor e consumo, mas o satélite pode não ver um temporal local.
+- A divisão por causa, por região e por calor foi feita depois de ver o resultado principal. Só a primeira linha do que achamos segue a regra escrita antes.
+- Contamos faltas de luz, não pessoas nem horas sem energia.
+- O tempo vem de uma grade de cerca de 50 km. Ela não vê os pontos mais quentes dentro das cidades.
+- Lugares com nome de município não representam as grandes cidades, onde um município tem muitas áreas.
+- 2026 ficou de fora, porque o formato dos dados mudou.
 
-## Cite and reuse
+## Citar e reusar
 
-See [`CITATION.cff`](CITATION.cff). Please also cite the data: [ANEEL open data](https://dadosabertos.aneel.gov.br/) and [NASA POWER](https://power.larc.nasa.gov/). The source files are not copied here. Code under the [MIT licence](LICENSE). This project is not connected to ANEEL or NASA.
+Veja [`CITATION.cff`](CITATION.cff). Cite também os dados: [dados abertos da ANEEL](https://dadosabertos.aneel.gov.br/) e [NASA POWER](https://power.larc.nasa.gov/). Os arquivos originais não estão copiados aqui. Código sob a [licença MIT](LICENSE). Este projeto não tem ligação com a ANEEL nem com a NASA.
